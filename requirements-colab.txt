@@ -1,0 +1,9 @@
+# GPU training environment for Google Colab.
+# Keep Colab's preinstalled CUDA-compatible PyTorch.
+# Resolve and record exact package versions during the Colab preflight.
+
+transformers[torch]
+peft
+trl[peft]
+datasets
+accelerate

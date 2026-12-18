@@ -1,0 +1,21 @@
+[project]
+name = "open-model-fine-tuning"
+version = "0.1.0"
+description = "A Streamlit workbench for dataset preparation, LoRA configuration and evaluation reporting."
+requires-python = ">=3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

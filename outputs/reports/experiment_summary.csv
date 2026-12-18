@@ -1,0 +1,2 @@
+﻿model,dataset,method,training_examples,evaluation_examples,training_duration_seconds,gpu,epochs,learning_rate,lora_rank,lora_alpha,lora_dropout,max_sequence_length,batch_size,gradient_accumulation_steps,train_loss,train_runtime,base_model_loss,finetuned_model_loss,loss_difference,percentage_change,loss_improved,loss_reduction_percent
+Qwen/Qwen2.5-0.5B-Instruct,databricks/databricks-dolly-15k,LoRA,450,50,204.47,Tesla T4,1,0.0002,8,16,0.05,2048,1,4,1.987300130118311,203.6374,2.3349504470825195,1.851954460144043,-0.48299598693847656,-20.68549195731206,True,20.68549195731206

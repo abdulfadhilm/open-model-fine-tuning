@@ -1,0 +1,10 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "databricks/databricks-dolly-15k",
+    "evaluation_examples": 50,
+    "base_model_loss": 2.3349504470825195,
+    "finetuned_model_loss": 1.851954460144043,
+    "loss_difference": -0.48299598693847656,
+    "percentage_change": -20.68549195731206,
+    "evaluation_method": "Same held-out examples and completion-only labels"
+}

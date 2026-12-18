@@ -1,0 +1,42 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "databricks/databricks-dolly-15k",
+    "method": "LoRA",
+    "training_examples": 450,
+    "evaluation_examples": 50,
+    "training_duration_seconds": 204.47,
+    "gpu": "Tesla T4",
+    "training_configuration": {
+        "epochs": 1,
+        "learning_rate": 0.0002,
+        "lora_rank": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.05,
+        "target_modules": [
+            "k_proj",
+            "o_proj",
+            "q_proj",
+            "v_proj"
+        ],
+        "max_sequence_length": 2048,
+        "batch_size": 1,
+        "gradient_accumulation_steps": 4
+    },
+    "training_metrics": {
+        "train_runtime": 203.6374,
+        "train_samples_per_second": 2.21,
+        "train_steps_per_second": 0.555,
+        "total_flos": 214724279565312.0,
+        "train_loss": 1.987300130118311,
+        "epoch": 1.0
+    },
+    "evaluation": {
+        "method": "Same held-out examples and completion-only labels",
+        "base_model_loss": 2.3349504470825195,
+        "finetuned_model_loss": 1.851954460144043,
+        "loss_difference": -0.48299598693847656,
+        "percentage_change": -20.68549195731206,
+        "loss_improved": true,
+        "loss_reduction_percent": 20.68549195731206
+    }
+}
