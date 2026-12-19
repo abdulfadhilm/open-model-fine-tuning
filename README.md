@@ -93,7 +93,7 @@ See [Training Environment](docs/training_environment.md) for the complete config
 Clone the repository:
 
 ```powershell
-git clone https://github.com/abdulfadhil/open-model-fine-tuning.git
+git clone https://github.com/abdulfadhilm/open-model-fine-tuning.git
 cd open-model-fine-tuning
 ```
 
